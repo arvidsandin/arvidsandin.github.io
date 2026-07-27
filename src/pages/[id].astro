@@ -3,7 +3,7 @@ import type { PortfolioEntry } from "../content.config";
 import { getCollection, render } from "astro:content";
 export async function getStaticPaths() {
   const entries: PortfolioEntry[] = await getCollection("portfolio");
-  console.log(entries);
+
   return entries.map((entry) => ({
     params: { id: entry.id },
     props: { entry: entry },

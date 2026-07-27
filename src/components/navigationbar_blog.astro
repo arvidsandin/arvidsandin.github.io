@@ -1,10 +1,19 @@
 ---
 import NavBarItem from "./navbaritem.astro";
 import LightDarkModeToggler from "./light_darkmodetoggler.astro";
+import Icon from "../components/icon.astro";
+import notByAIIcon from "../icons/Written-By-a-Human-Not-By-AI-Badge-white.svg";
 ---
 
 <div class="navigation-bar">
   <NavBarItem link="/" id="homelink" text="Home" />
+  <Icon
+    icon={notByAIIcon}
+    link="https://notbyai.fyi"
+    height="42px"
+    width="auto"
+    class="icon-badge"
+  />
   <LightDarkModeToggler />
 </div>
 <style>
@@ -19,5 +28,8 @@ import LightDarkModeToggler from "./light_darkmodetoggler.astro";
     flex-direction: row;
     position: relative;
     z-index: 2;
+  }
+  .icon-badge {
+    margin-left: 12px;
   }
 </style>
