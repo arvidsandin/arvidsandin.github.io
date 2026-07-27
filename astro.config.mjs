@@ -1,12 +1,15 @@
 // @ts-check
 import { defineConfig } from "astro/config";
-import rehypeInlineCodeClass from "./rehype-inline-code-class.js";
+import inlineCodeClass from "./hast-inline-code-class.js";
+import { satteri } from "@astrojs/markdown-satteri";
 
 // https://astro.build/config
 export default defineConfig({
   site: "https://arvid.sandin.dev",
   markdown: {
-    rehypePlugins: [rehypeInlineCodeClass],
+    processor: satteri({
+      hastPlugins: [inlineCodeClass()],
+    }),
     syntaxHighlight: "prism",
   },
   build: {
