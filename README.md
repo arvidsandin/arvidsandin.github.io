@@ -1,6 +1,6 @@
 ## About The Project
 
-This is the code fo my personal website and portfolio which can be found at [arvid.sandin.dev](https://arvid.sandin.dev)
+This is the code for my personal website and portfolio which can be found at [arvid.sandin.dev](https://arvid.sandin.dev)
 
 ### Built With
 
