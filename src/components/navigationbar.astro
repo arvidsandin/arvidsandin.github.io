@@ -72,59 +72,60 @@ import hamburger from "../icons/menu-lined.svg";
     </div>
     <div class="expandable-content" id="hamburger-content">
       {
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/"
-            id="homelink"
-            text="Home"
-          />
-        )
-      }{
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/blog"
-            id="bloglink"
-            text="Blog"
-          />
-        )
-      }{
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/thesis"
-            id="thesisLink"
-            text="Illegal Cookie Banners"
-          />
-        )
-      }{
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/custom-top-sort"
-            id="custom-top-sortLink"
-            text="Custom top sort"
-          />
-        )
-      }{
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/colorCodes"
-            id="colorcodesLink"
-            text="Color Codes"
-          />
-        )
-      }{
-        (
-          <NavBarItem
-            class="expandable-content-item"
-            link="/draw-contest"
-            id="drawcontestLink"
-            text="Draw contest"
-          />
-        )
+        <NavBarItem
+          class="expandable-content-item"
+          link="/"
+          id="homelink"
+          text="Home"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/blog"
+          id="bloglink"
+          text="Blog"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/thesis"
+          id="thesisLink"
+          text="Illegal Cookie Banners"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/custom-top-sort"
+          id="custom-top-sortLink"
+          text="Custom top sort"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/llmBenchmark"
+          id="llmBenchmarkLink"
+          text="LLM Benchmark"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/colorCodes"
+          id="colorcodesLink"
+          text="Color Codes"
+        />
+      }
+      {
+        <NavBarItem
+          class="expandable-content-item"
+          link="/draw-contest"
+          id="drawcontestLink"
+          text="Draw contest"
+        />
       }
     </div>
   </div>
@@ -141,6 +142,12 @@ import hamburger from "../icons/menu-lined.svg";
     link="/custom-top-sort"
     id="custom-top-sortLink"
     text="Custom top sort"
+  />
+  <NavBarItem
+    class="hide-on-mobile"
+    link="/llmBenchmark"
+    id="llmBenchmarkLink"
+    text="LLM Benchmark"
   />
   <NavBarItem
     class="hide-on-mobile"
@@ -204,7 +211,7 @@ import hamburger from "../icons/menu-lined.svg";
   /* TODO: remove hard coded heights */
   .expanded {
     opacity: 1;
-    height: 600%;
+    height: 700%;
   }
   .expandable-content-item {
     width: 100%;
