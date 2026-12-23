@@ -10,9 +10,9 @@
     "deploy": "astro build && gh-pages -d dist"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.4.13",
-    "markdown-it": "^14.3.0",
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.5.3",
+    "markdown-it": "^14.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
